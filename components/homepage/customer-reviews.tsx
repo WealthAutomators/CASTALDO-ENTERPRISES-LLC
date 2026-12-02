@@ -9,7 +9,7 @@ export function CustomerReviews() {
       <Container>
         <SectionHeading
           title="Customer Reviews"
-          subtitle="What our community says about shopping with Castaldo."
+          subtitle="What customers say about the products they use every day."
           centered
         />
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -22,6 +22,7 @@ export function CustomerReviews() {
                 &ldquo;
               </span>
               <StarRating rating={t.rating} showCount={false} size="sm" />
+              <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-secondary">{t.product}</p>
               <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
                 {t.text}
               </p>

@@ -32,7 +32,7 @@ export default function AboutPage() {
               pieces — we select items that balance form, function, and lasting quality.
             </p>
             <p className="mt-4">
-              Based in Howell, New Jersey, we partner with trusted suppliers to offer premium
+              We partner with trusted suppliers to offer premium
               products without compromise. Every piece in our catalog is chosen with intention, and
               our team is dedicated to making your shopping experience calm, clear, and considered
               from browsing to checkout.
@@ -57,11 +57,12 @@ export default function AboutPage() {
           ))}
         </div>
 
-        <PageSection title="What Our Customers Say" className="mt-16">
+        <PageSection title="What Customers Say About Our Products" className="mt-16">
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {testimonials.map((t) => (
               <div key={t.id} className="rounded-lg border border-border bg-card p-6 shadow-sm">
                 <StarRating rating={t.rating} showCount={false} size="md" />
+                <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-primary">{t.product}</p>
                 <p className="mt-4 text-sm leading-relaxed text-muted-foreground">&ldquo;{t.text}&rdquo;</p>
                 <p className="mt-4 text-sm font-medium">{t.name}</p>
                 <p className="text-xs text-muted-foreground">{t.location}</p>
